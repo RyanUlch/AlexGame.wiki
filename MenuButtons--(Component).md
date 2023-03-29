@@ -1,4 +1,4 @@
-# Menu Buttons - ```src/components/MenuButtons.vue```
+# Menu Buttons - ```src/components/MenuButtons/MenuButtons.vue```
 ## Properties:
 ```
 btnInfoArray: {
